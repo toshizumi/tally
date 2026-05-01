@@ -1,0 +1,23 @@
+-- このファイルを tally_config.lua にコピーして編集してください
+-- chmod 600 tally_config.lua を忘れずに
+
+return {
+    -- Slack User OAuth Token (xoxp-...)
+    -- 取得手順:
+    --   1. https://api.slack.com/apps で New App → From scratch
+    --   2. OAuth & Permissions → User Token Scopes に users.profile:write を追加
+    --   3. Install to Workspace
+    --   4. User OAuth Token (xoxp-...) をコピー
+    slackToken = "xoxp-YOUR-TOKEN-HERE",
+
+    -- アプリごとのステータス
+    statusByApp = {
+        zoom  = { emoji = ":headphones:",         text = "Zoom中" },
+        meet  = { emoji = ":movie_camera:",       text = "Meet中" },
+        teams = { emoji = ":office:",             text = "Teams中" },
+        webex = { emoji = ":telephone_receiver:", text = "Webex中" },
+    },
+
+    -- アプリ判別できなかったときのフォールバック
+    defaultStatus = { emoji = ":phone:", text = "通話中" },
+}

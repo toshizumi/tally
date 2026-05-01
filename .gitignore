@@ -1,0 +1,11 @@
+# 実トークンを含む設定ファイル（.exampleのみコミット）
+tally_config.lua
+
+# macOS
+.DS_Store
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+*.swo
